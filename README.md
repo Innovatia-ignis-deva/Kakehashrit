@@ -1,5 +1,5 @@
-<h1 align="center">⚡ Kakehashira 架け橋</h1>
-<p align="center"><i>Kakehashira means "bridge" in Japanese.</i><br><b>Python ⇄ C++ ⇄ JavaScript</b> converter, syntax auto-fixer and command reference<br>in a glassy Streamlit website.</p>
+<h1 align="center">😎😎 Kakehashrit 架け橋リット</h1>
+<p align="center"><i>Kakehashi means "bridge" in Japanese.</i><br><b>Python ⇄ C++ ⇄ JavaScript</b> converter, syntax auto-fixer and command reference<br>in a glassy Streamlit website.</p>
 <p align="center">Made by <b>Devashrit Panda</b></p>
 
 ## Features
